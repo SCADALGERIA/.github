@@ -34,4 +34,4 @@ The **[documentation](https://docs.scadalgeria.com)** explains each step.
 
 **Connect your devices. Supervise everything.**
 
-Built in Algeria · [LinkedIn](https://www.linkedin.com/company/scadalgeria) · [YouTube](https://www.youtube.com/@scadalgeria) · [Instagram](https://www.instagram.com/scadalgeria/) · [Facebook](https://www.facebook.com/SCADALGERIA/) · [contact@scadalgeria.com](mailto:contact@scadalgeria.com)
+Built in Algeria · [Open the app](https://app.scadalgeria.com) · [LinkedIn](https://www.linkedin.com/company/scadalgeria) · [YouTube](https://www.youtube.com/@scadalgeria) · [Instagram](https://www.instagram.com/scadalgeria/) · [Facebook](https://www.facebook.com/SCADALGERIA/) · [contact@scadalgeria.com](mailto:contact@scadalgeria.com)
