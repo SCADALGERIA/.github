@@ -2,7 +2,7 @@
 
 **Cloud SCADA & Industrial IoT platform for real-time supervision and control.**
 
-SCADALGERIA is live. Connect your devices and applications, then monitor, control and analyze your installations from the browser.
+Connect your devices and applications, then monitor, control and analyze your installations from the browser.
 
 [Website](https://scadalgeria.com) · [Open the app](https://app.scadalgeria.com) · [Documentation](https://docs.scadalgeria.com)
 
@@ -18,7 +18,7 @@ Devices connect securely over MQTTS with one configuration file that you downloa
 
 1. **[Create your workspace](https://app.scadalgeria.com/auth/register)** for free.
 2. Model your equipment, design your HMI screens and test them in simulation.
-3. Subscribe when you are ready, then connect your devices and go live.
+3. Subscribe when you are ready, then connect your devices.
 
 The **[documentation](https://docs.scadalgeria.com)** explains each step.
 
